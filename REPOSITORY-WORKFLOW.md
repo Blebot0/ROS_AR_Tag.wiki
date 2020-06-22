@@ -3,9 +3,9 @@
 ***
 
 
-## Pre-required Knowledge: Beginner Proefficiency with ROS, Gazebo, and Rviz
+# Pre-required Knowledge: Beginner Proefficiency with ROS, Gazebo, and Rviz
 
-## Goal: Detecting AR tags and finding their poses using Ros Alvar pkg
+# Goal: Detecting AR tags and finding their poses using Ros Alvar pkg
 
 ***
 
