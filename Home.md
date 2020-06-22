@@ -1,4 +1,4 @@
-### Welcome to the ROS_AR_Tag wiki!
+# Welcome to the ROS_AR_Tag wiki!
 
 ***
 
